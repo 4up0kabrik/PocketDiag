@@ -93,3 +93,9 @@ PocketDiag — лёгкая портативная утилита для диа�
 ### Лицензия
 
 [MIT](LICENSE) · [Лицензия .NET](docs/dotnet/LICENSE.TXT) · [Уведомления сторонних компонентов](docs/dotnet/THIRD-PARTY-NOTICES.TXT)
+
+<img width="814" height="545" alt="image" src="https://github.com/user-attachments/assets/e803f05a-7ee5-4473-9681-caa943c81dfd" />
+
+<img width="812" height="545" alt="image" src="https://github.com/user-attachments/assets/426d212b-4901-4cb3-abda-01039b08bf9f" />
+
+
