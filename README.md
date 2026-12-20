@@ -1,5 +1,9 @@
 # PocketDiag 1.0.0
 
+"You don't need to carry an ambulance around to save your PC. Sometimes, a first-aid kit is enough."
+
+"Не обязательно таскать с собой машину скорой помощи, чтобы спасти компьютер. Иногда достаточно аптечки."
+
 [English](#english) · [Русский](#русский)
 
 ## English
