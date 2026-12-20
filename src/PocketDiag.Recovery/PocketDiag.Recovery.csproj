@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>PocketDiag</AssemblyName>
+    <Version>1.0.0</Version>
+    <Product>PocketDiag</Product>
+    <Company>PocketDiag</Company>
+    <Description>PocketDiag · Диагностика компьютера</Description>
+    <ApplicationIcon>PocketDiag.ico</ApplicationIcon>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishAot>true</PublishAot>
+    <OptimizationPreference>Size</OptimizationPreference>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <UseSystemResourceKeys>true</UseSystemResourceKeys>
+    <EventSourceSupport>false</EventSourceSupport>
+    <StackTraceSupport>false</StackTraceSupport>
+    <DebuggerSupport>false</DebuggerSupport>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <NativeDebugSymbols>false</NativeDebugSymbols>
+    <IlcGenerateStackTraceData>false</IlcGenerateStackTraceData>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../PocketDiag.Core/PocketDiag.Core.csproj" />
+    <Compile Include="../PocketDiag.Windows/*.cs" Link="Windows/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <!-- Optional desktop functions must not become loader requirements in WinRE. -->
+  <Target Name="KeepDesktopImportsLazy" AfterTargets="SetupOSSpecificProps">
+    <ItemGroup>
+      <DirectPInvokeList Remove="@(DirectPInvokeList)" />
+      <DirectPInvoke Include="kernel32" />
+    </ItemGroup>
+  </Target>
+</Project>

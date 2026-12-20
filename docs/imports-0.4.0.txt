@@ -1,0 +1,276 @@
+
+Dump of file PocketDiag.exe
+
+File Type: EXECUTABLE IMAGE
+
+  Section contains the following imports:
+
+    ADVAPI32.dll
+             14012A000 Import Address Table
+             1401B08F8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          1F AdjustTokenPrivileges
+                         19C LookupPrivilegeValueW
+                         211 OpenProcessToken
+
+    KERNEL32.dll
+             14012A020 Import Address Table
+             1401B0918 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          90 CancelThreadpoolIo
+                          A2 CloseHandle
+                          AC CloseThreadpoolIo
+                          AF CloseThreadpoolWork
+                          DD CreateEventExW
+                          EB CreateFileW
+                         114 CreateThread
+                         117 CreateThreadpoolIo
+                         118 CreateThreadpoolTimer
+                         11A CreateThreadpoolWork
+                         134 DeleteCriticalSection
+                         13B DeleteFileW
+                         146 DeviceIoControl
+                         154 DuplicateHandle
+                         15C EnterCriticalSection
+                         18F ExpandEnvironmentStringsW
+                         197 FileTimeToSystemTime
+                         1A2 FindClose
+                         1A8 FindFirstFileExW
+                         1CD FlushFileBuffers
+                         1D5 FormatMessageW
+                         1D6 FreeConsole
+                         1D9 FreeLibrary
+                         1F1 GetCPInfoExW
+                         218 GetConsoleCP
+                         22A GetConsoleMode
+                         22E GetConsoleOutputCP
+                         22F GetConsoleProcessList
+                         246 GetCurrentProcess
+                         249 GetCurrentProcessorNumberEx
+                         24A GetCurrentThread
+                         25F GetDriveTypeW
+                         262 GetDynamicTimeZoneInformation
+                         269 GetEnvironmentVariableW
+                         272 GetFileAttributesExW
+                         278 GetFileInformationByHandleEx
+                         27F GetFileType
+                         28A GetFullPathNameW
+                         292 GetLastError
+                         29F GetLongPathNameW
+                         2A6 GetModuleFileNameW
+                         2AA GetModuleHandleW
+                         2B7 GetNativeSystemInfo
+                         2CC GetOverlappedResult
+                         2E2 GetProcAddress
+                         308 GetStdHandle
+                         316 GetSystemDirectoryW
+                         31D GetSystemTime
+                         33A GetThreadPriority
+                         342 GetTickCount64
+                         348 GetTimeZoneInformation
+                         397 InitializeConditionVariable
+                         39A InitializeCriticalSection
+                         3F5 LeaveCriticalSection
+                         3FB LoadLibraryExW
+                         402 LocalAlloc
+                         407 LocalFree
+                         428 MultiByteToWideChar
+                         458 PeekConsoleInputW
+                         47D QueryDosDeviceW
+                         486 QueryPerformanceCounter
+                         487 QueryPerformanceFrequency
+                         48F QueryUnbiasedInterruptTime
+                         49E RaiseFailFastException
+                         4A5 ReadConsoleInputW
+                         4AB ReadConsoleW
+                         4AE ReadFile
+                         505 ResetEvent
+                         50C ResumeThread
+                         561 SetEvent
+                         56B SetFileInformationByHandle
+                         57D SetLastError
+                         5A4 SetThreadErrorMode
+                         5AC SetThreadPriority
+                         5B6 SetThreadpoolTimer
+                         5CD Sleep
+                         5CE SleepConditionVariableCS
+                         5D3 StartThreadpoolIo
+                         5D5 SubmitThreadpoolWork
+                         5D9 SystemTimeToFileTime
+                         5FB TzSpecificLocalTimeToSystemTime
+                         619 VirtualAlloc
+                         61C VirtualFree
+                         629 WaitForMultipleObjectsEx
+                         62A WaitForSingleObject
+                         633 WakeConditionVariable
+                         651 WideCharToMultiByte
+                         664 WriteConsoleW
+                         665 WriteFile
+                         49D RaiseException
+                          14 AddVectoredExceptionHandler
+                         51D RtlVirtualUnwind
+                         50E RtlCaptureContext
+                         51A RtlRestoreContext
+                         614 VerSetConditionMask
+                         1C7 FlsAlloc
+                         1C9 FlsGetValue
+                         1CB FlsSetValue
+                         62B WaitForSingleObjectEx
+                          DE CreateEventW
+                         247 GetCurrentProcessId
+                         5D8 SwitchToThread
+                         24B GetCurrentThreadId
+                         5D6 SuspendThread
+                         1CF FlushProcessWriteBuffers
+                         32F GetThreadContext
+                         5A2 SetThreadContext
+                         31F GetSystemTimeAsFileTime
+                          F7 CreateMemoryResourceNotification
+                         482 QueryInformationJobObject
+                         2A9 GetModuleHandleExW
+                         2E3 GetProcessAffinityMask
+                         618 VerifyVersionInfoW
+                         398 InitializeContext
+                         263 GetEnabledXStateFeatures
+                         410 LocateXStateFeature
+                         5C8 SetXStateFeaturesMask
+                         621 VirtualQuery
+                         12A DebugBreak
+                         5D0 SleepEx
+                         376 GlobalMemoryStatusEx
+                         319 GetSystemInfo
+                         29A GetLogicalProcessorInformation
+                         29B GetLogicalProcessorInformationEx
+                         290 GetLargePageMinimum
+                         623 VirtualUnlock
+                         61B VirtualAllocExNuma
+                         3BC IsProcessInJob
+                         2BC GetNumaHighestNodeNumber
+                         2E7 GetProcessGroupAffinity
+                         2A3 GetMaximumProcessorGroupCount
+                         3E0 K32GetProcessMemoryInfo
+                         3B5 IsDebuggerPresent
+                         5F0 TlsFree
+                         5F3 TlsSetValue
+                         5F1 TlsGetValue
+                         5EF TlsAlloc
+                         39B InitializeCriticalSectionAndSpinCount
+                         158 EncodePointer
+                         518 RtlPcToFileHeader
+                         51C RtlUnwindEx
+                         39F InitializeSListHead
+                         3BD IsProcessorFeaturePresent
+                         5DD TerminateProcess
+                         5BD SetUnhandledExceptionFilter
+                         600 UnhandledExceptionFilter
+                         516 RtlLookupFunctionEntry
+
+    ole32.dll
+             14012A630 Import Address Table
+             1401B0F28 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          98 CoWaitForMultipleHandles
+                          61 CoInitializeEx
+
+    api-ms-win-crt-math-l1-1-0.dll
+             14012A510 Import Address Table
+             1401B0E08 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          7C ceil
+                          ED modf
+                          DA log
+                           9 __setusermatherr
+
+    api-ms-win-crt-string-l1-1-0.dll
+             14012A5F8 Import Address Table
+             1401B0EF0 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          89 strcpy_s
+                          2A _stricmp
+                          86 strcmp
+                          A6 wcsncmp
+                          88 strcpy
+                          8B strlen
+
+    api-ms-win-crt-convert-l1-1-0.dll
+             14012A4C0 Import Address Table
+             1401B0DB8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          65 strtoull
+
+    api-ms-win-crt-stdio-l1-1-0.dll
+             14012A5D8 Import Address Table
+             1401B0ED0 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          54 _set_fmode
+                           B __stdio_common_vsnprintf_s
+                           1 __p__commode
+
+    api-ms-win-crt-runtime-l1-1-0.dll
+             14012A538 Import Address Table
+             1401B0E30 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          40 _seh_filter_exe
+                          42 _set_app_type
+                          54 abort
+                          67 terminate
+                          19 _configure_wide_argv
+                          35 _initialize_wide_environment
+                          29 _get_initial_wide_environment
+                          36 _initterm
+                          37 _initterm_e
+                          55 exit
+                          23 _exit
+                          1E _crt_atexit
+                           6 __p___wargv
+                          16 _cexit
+                          15 _c_exit
+                          3D _register_thread_local_exe_atexit_callback
+                           4 __p___argc
+                          3C _register_onexit_function
+                          34 _initialize_onexit_table
+
+    api-ms-win-crt-locale-l1-1-0.dll
+             14012A500 Import Address Table
+             1401B0DF8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                           8 _configthreadlocale
+
+    api-ms-win-crt-heap-l1-1-0.dll
+             14012A4D0 Import Address Table
+             1401B0DC8 Import Name Table
+                     0 time date stamp
+                     0 Index of first forwarder reference
+
+                          18 free
+                          16 _set_new_mode
+                          19 malloc
+                          17 calloc
+                           8 _callnewh
+
+  Summary
+
+       6A000 .data
+       13000 .pdata
+       88000 .rdata
+        1000 .reloc
+        1000 .rsrc
+      129000 .text

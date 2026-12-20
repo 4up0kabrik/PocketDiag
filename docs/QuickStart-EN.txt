@@ -1,0 +1,57 @@
+﻿PocketDiag 1.0.0   /   English   /   Windows x64
+
+GET STARTED
+Extract the archive. Open PD100EN\PocketDiag.exe in Windows.
+There is no installer. The executable runs on its own.
+
+Press F5 for a new quick scan. Save any results you want to keep first.
+A scan uses the available sources. Missing data does not imply a healthy PC.
+Use the wheel, scroll bar, arrow keys, Page Up/Down, Home and End.
+
+1   Overview       2   Storage       3   System       4   Logs
+5   Boot           6   Report        7   Battery      8   Hardware
+9   Monitor        0   Network
+
+Storage and Logs   D toggles the SMART or Disk errors view.
+System             Select Windows for event logs and file verification.
+Monitor            G switches to GPU sensors. Tab selects a GPU.
+                   Space pauses or restarts sampling. Polling can wake a GPU.
+Network            P opens IPv4 ping. The recipient sees your source IP.
+Report             Choose a new TXT or JSON file and confirm the path.
+                   Review the file before sharing it. It includes hardware
+                   models, Windows paths, event sources and timestamps.
+
+WINDOWS RECOVERY ENVIRONMENT
+Copy the PD100EN directory to a working USB drive. No formatting is needed.
+In the recovery command prompt, find the drive letter. It can change.
+Replace E: below with the USB drive letter. Enter each command separately.
+
+E:\PD100EN\PocketDiag.exe --self-test
+echo %ERRORLEVEL%
+E:\PD100EN\PocketDiag.exe
+
+Exit code 0 for the self-test means the app started and read volume sizes.
+In the recovery menu, use 3 to choose Windows. Do not assume it is on C:.
+Use 1 for a quick scan, 14 for SMART and 15 for storage events.
+Use 6 to save to a healthy drive. Enter cancels saving. Use 0 to exit.
+Some APIs and drivers may be missing in recovery. Do not assign letters,
+unlock drives or modify the recovery environment just to run this tool.
+
+MANUAL SYSTEM FILE CHECK
+Use System > Verify files or menu item 16. SFC /verifyonly requires
+administrator privileges and explicit confirmation. It can generate disk
+activity and Windows logs. It does not repair files. Back up critical data
+first if a drive may be failing. For offline Windows, verify both Windows
+and boot paths. Cancel if unsure. Esc requests cancellation. Limit 30 min.
+
+COMMAND LINE
+PocketDiag.exe --help
+PocketDiag.exe --windows
+PocketDiag.exe --smart
+PocketDiag.exe --disk-events
+PocketDiag.exe --json
+
+The quick scan skips SFC, active ping and GPU polling. JSON goes to stdout.
+Exit 1 can indicate missing permissions or unavailable data. Read the output.
+This unsigned build was tested on Windows 11 x64. Windows 10 and this
+version in stock WinRE have not been verified.
